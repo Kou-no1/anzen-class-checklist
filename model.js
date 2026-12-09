@@ -1,4 +1,4 @@
-/* 安全学級チェックリスト — independent, local-only state model */
+/* 学校安全チェック — independent, local-only state model */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.SafetyModel=api;})(globalThis,function(){'use strict';
 const VERSION=7, KEY='manabitane:anzen-class-checklist:v1', MAX=1000;
 const groups=[['route','通路・避難'],['furniture','机・棚・掲示物'],['openings','窓・出入口'],['equipment','電気・用具'],['environment','床・室内環境']];
